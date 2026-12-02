@@ -355,7 +355,7 @@ const LINKS = [
         url: "https://selfservice.baytown.org/ess/default.aspx"
       },
       {
-        name: "Sequoia Physicals",
+        name: "Frontline Physicals",
         desc: "Sequoia — annual physicals",
         url: "https://sequoiami.com/portal/"
       },
