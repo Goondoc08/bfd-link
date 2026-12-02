@@ -356,8 +356,8 @@ const LINKS = [
       },
       {
         name: "Frontline Physicals",
-        desc: "Vasana — annual physicals",
-        url: "https://platform.vasana.ai/login"
+        desc: "Sequoia — annual physicals",
+        url: "https://sequoiami.com/portal/"
       },
       {
         name: "Baytown Benefits",
